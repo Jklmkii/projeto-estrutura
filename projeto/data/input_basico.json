@@ -1,0 +1,40 @@
+{
+  "telemetria": {
+    "bateria": 50,
+    "temperatura_cpu": 45,
+    "velocidade": 30
+  },
+  "processos": [
+    {
+      "id": 1,
+      "prioridade": 5,
+      "deadline": 100,
+      "tempo_execucao": 20,
+      "critico": false
+    },
+    {
+      "id": 2,
+      "prioridade": 8,
+      "deadline": 50,
+      "tempo_execucao": 10,
+      "critico": true
+    },
+    {
+      "id": 3,
+      "prioridade": 3,
+      "deadline": 150,
+      "tempo_execucao": 30,
+      "critico": false
+    }
+  ],
+  "interrupcoes": [
+    {
+      "id": 101,
+      "prioridade": 500
+    },
+    {
+      "id": 102,
+      "prioridade": 300
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "telemetria": {
+    "bateria": 15,
+    "temperatura_cpu": 85,
+    "velocidade": 75
+  },
+  "processos": [
+    {
+      "id": 1,
+      "prioridade": 7,
+      "deadline": 100,
+      "tempo_execucao": 20,
+      "critico": false
+    },
+    {
+      "id": 2,
+      "prioridade": 7,
+      "deadline": 100,
+      "tempo_execucao": 25,
+      "critico": true
+    },
+    {
+      "id": 3,
+      "prioridade": 2,
+      "deadline": 50,
+      "tempo_execucao": 15,
+      "critico": false
+    },
+    {
+      "id": 4,
+      "prioridade": 10,
+      "deadline": 75,
+      "tempo_execucao": 5,
+      "critico": true
+    },
+    {
+      "id": 5,
+      "prioridade": 1,
+      "deadline": 200,
+      "tempo_execucao": 40,
+      "critico": false
+    }
+  ],
+  "interrupcoes": [
+    {
+      "id": 201,
+      "prioridade": 900
+    },
+    {
+      "id": 202,
+      "prioridade": 850
+    },
+    {
+      "id": 203,
+      "prioridade": 900
+    }
+  ]
+}
